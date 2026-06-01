@@ -1,0 +1,9 @@
+job_id,name,service,lat,lng,est_minutes,revenue
+1,Suwanee Client A,Pressure Washing,34.0497,-84.0699,90,280
+2,Buford Client B,Moving,34.1187,-83.9915,180,420
+3,Gainesville Client C,Landscaping,34.2979,-83.8241,120,250
+4,Dacula Client D,Auto Detailing,33.9896,-83.8984,150,200
+5,Grayson Client E,Pressure Washing,33.8973,-83.9576,90,300
+6,Lawrenceville Client F,Labor,33.9563,-83.9879,60,180
+7,Duluth Client G,Auto Detailing,34.0029,-84.1449,120,220
+8,Cumming Client H,Landscaping,34.2073,-84.1401,90,270
